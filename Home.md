@@ -1,7 +1,5 @@
 # Install Instruction
 
-## Installer
-
 * [Redhat](rpm)
 * [Fedora](rpm)
 * [CentOS](rpm)
