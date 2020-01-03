@@ -1,4 +1,10 @@
-Run the following commands:
+# Using Installer
+
+```
+sh -c 'sh -c "$(curl -sL https://nextdns.io/install)"'
+```
+
+# Manual Install
 
 ```
 wget -qO - https://nextdns.io/repo.gpg | sudo apt-key add -
