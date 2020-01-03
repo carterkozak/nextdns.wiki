@@ -8,3 +8,9 @@
 ```
 brew install nextdns/tap/nextdns
 ```
+
+## Official App
+
+1. Install our official app from the Mac App Store → https://apps.apple.com/app/nextdns/id1464122853.
+2. In the app menu, click on `Preferences…` then enter your configuration ID as `Custom config`.
+3. In the app menu, click `Connect`.
