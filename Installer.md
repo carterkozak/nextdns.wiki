@@ -1,7 +1,5 @@
-Run the following command:
-
+1. Run the following command:
 ```
 sh -c 'sh -c "$(curl -sL https://nextdns.io/install)"'
 ```
-
-Follow the instructions.
+2. Follow the instructions.
