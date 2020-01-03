@@ -1,0 +1,27 @@
+# Install Instruction
+
+## Installer
+
+* [Redhat](rpm)
+* [Fedora](rpm)
+* [CentOS](rpm)
+* [Debian](deb)
+* [Ubuntu](deb)
+* [Linux Arch](arch)
+* [FreeBSD](freebsd)
+* [NetBSD](installer)
+* [OpenBSD](installer)
+* [DragonFly](installer)
+* [MacOS](brew)
+* [Windows](windows)
+* [OpenWRT](openwrt)
+* [ASUS-Merlin](merlin)
+* [pfSense](installer-ssh)
+* [Ubiquiti EdgeOS](installer-ssh)
+* [VyOS](installer-ssh)
+* [Synology](synology)
+* [DD-WRT](ddwrt)
+* Entware (WIP)
+* OpnSense (soon)
+* Tomato (soon)
+* QNAP (soon)
