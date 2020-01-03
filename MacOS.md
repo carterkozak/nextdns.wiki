@@ -5,8 +5,26 @@
 
 ## Manual Install
 
+1. Install the binary
 ```
 brew install nextdns/tap/nextdns
+```
+
+2. Configure it:
+
+For a workstation:
+```
+sudo nextdns install \
+  -config <your config id> \
+  -report-client-info \
+  -auto-activate
+```
+For a router/server:
+```
+sudo nextdns install \
+  -config <your config id> \
+  -report-client-info \
+  -setup-router
 ```
 
 ## Official App
