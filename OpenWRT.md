@@ -1,4 +1,4 @@
-## All versions (Recommended)
+## All versions
 
 1. Enable SSH access to the router via the GUI in System -> Administration
 2. Connect to the router using SSH
