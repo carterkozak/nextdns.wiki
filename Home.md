@@ -1,11 +1,11 @@
 # Install Instruction
 
-* [Redhat](RPM Based Distribution)
-* [Fedora](RPM Based Distribution)
-* [CentOS](RPM Based Distribution)
-* [Debian](Debian Based Distribution)
-* [Ubuntu](Debian Based Distribution)
-* [Linux Arch](Linux Arch)
+* [Redhat](RPM-Based-Distribution)
+* [Fedora](RPM-Based-Distribution)
+* [CentOS](RPM-Based-Distribution)
+* [Debian](Debian-Based-Distribution)
+* [Ubuntu](Debian-Based-Distribution)
+* [Linux Arch](Linux-Arch)
 * [FreeBSD](FreeBSD)
 * [NetBSD](Installer)
 * [OpenBSD](Installer)
