@@ -1,5 +1,9 @@
 # Install Instruction
 
+* [iOS](iOS)
+* [Android](Android)
+* [MacOS](MacOS)
+* [Windows](Windows)
 * [Redhat](RPM-Based-Distribution)
 * [Fedora](RPM-Based-Distribution)
 * [CentOS](RPM-Based-Distribution)
@@ -10,8 +14,6 @@
 * [NetBSD](Installer)
 * [OpenBSD](Installer)
 * [DragonFly](Installer)
-* [MacOS](MacOS)
-* [Windows](Windows)
 * [OpenWRT](OpenWRT)
 * [ASUS-Merlin](ASUS-Merlin)
 * [pfSense](Installer)
