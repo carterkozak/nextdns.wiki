@@ -13,7 +13,7 @@
 * [MacOS](MacOS)
 * [Windows](Windows)
 * [OpenWRT](OpenWRT)
-* [ASUS-Merlin](merlin)
+* [ASUS-Merlin](ASUS-Merlin)
 * [pfSense](Installer)
 * [Ubiquiti EdgeOS](Installer)
 * [VyOS](Installer)
