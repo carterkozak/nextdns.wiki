@@ -9,4 +9,9 @@
     8. Wait till you get the web-GUI back, then disable Clean JFFS again.
     9. Click Save.
 2. Connect to SSH
-3. Execute: `sh -c 'sh -c "$(curl -sL https://nextdns.io/install)"'`
+3. Execute:
+```
+sh -c "$(printf "GET /install HTTP/1.0\nHost: nextdns.io\n\n" |
+    openssl s_client -quiet -connect "nextdns.io:443" 2>/dev/null |
+    sed -n '/^\r/,$p')"
+```
