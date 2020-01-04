@@ -20,7 +20,7 @@
 * [Ubiquiti EdgeOS](Installer)
 * [VyOS](Installer)
 * [Synology](Synology)
-* [DD-WRT](DDWRT)
+* [DD-WRT](DDWRT) (WIP)
 * Entware (WIP)
 * OpnSense (soon)
 * Tomato (soon)
