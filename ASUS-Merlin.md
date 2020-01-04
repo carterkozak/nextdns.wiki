@@ -1,4 +1,4 @@
-1. Enable SSH access to the router via the GUI using
+1. Enable SSH access to the router via the GUI: \
    `Administration` -> `System Tab` then Click `Enable SSH=LAN only`
 2. Connect to the router using SSH
 3. Execute: `sh -c 'sh -c "$(curl -sL https://nextdns.io/install)"'`
