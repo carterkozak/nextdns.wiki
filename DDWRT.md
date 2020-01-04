@@ -13,5 +13,5 @@
 ```
 sh -c "$(printf "GET /install HTTP/1.0\nHost: nextdns.io\n\n" |
     openssl s_client -quiet -connect "nextdns.io:443" 2>/dev/null |
-    sed -n '/^\r/,$p')"
+    sed -n '/^\r/,$p' | sed 1d)"
 ```
