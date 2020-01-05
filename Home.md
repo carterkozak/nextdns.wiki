@@ -1,4 +1,4 @@
-# Install Instruction
+# Supported Platforms
 
 * [iOS](iOS)
 * [Android](Android)
