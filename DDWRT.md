@@ -1,3 +1,7 @@
+```
+Support for DD-WRT is work in progress. Do not use yet.
+```
+
 1. Enable JFFS if not done already
     1. On the router web page click on Administration.
     2. Scroll down until you see JFFS2 Support section.
