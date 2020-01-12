@@ -9,6 +9,7 @@
 * [CentOS](RPM-Based-Distribution)
 * [Debian](Debian-Based-Distribution)
 * [Ubuntu](Debian-Based-Distribution)
+* [Raspbian](Debian-Based-Distribution)
 * [Linux Arch](Linux-Arch)
 * [FreeBSD](FreeBSD)
 * [NetBSD](Installer)
