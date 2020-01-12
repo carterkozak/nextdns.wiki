@@ -16,7 +16,7 @@
 * [OpenBSD](Installer)
 * [DragonFly](Installer)
 * [OpenWRT](OpenWRT)
-* [ASUS-Merlin](ASUS-Merlin)
+* [Asuswrt-Merlin](ASUS-Merlin)
 * [pfSense](Installer)
 * [Ubiquiti EdgeOS](Installer)
 * [VyOS](Installer)
