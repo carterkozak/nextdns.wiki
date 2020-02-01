@@ -18,7 +18,7 @@
 * [OpenWRT](OpenWRT)
 * [AsusWRT-Merlin](AsusWRT-Merlin)
 * [pfSense](Installer)
-* [Ubiquiti EdgeOS](Installer)
+* [Ubiquiti EdgeOS](EdgeOS)
 * [VyOS](Installer)
 * [Synology](Synology)
 * [DD-WRT](DDWRT) (WIP)
