@@ -1,4 +1,4 @@
-# Using Installer
+# Using the Installer
 
 ## Install
 
@@ -11,20 +11,30 @@ To upgrade to the last version, simply re-run the installer. If a new version is
 
 ## Troubleshooting
 
-If the installation fail, please the installer in debug mode and contact us at team@nextdns.io with the transcript of the installation:
+If the installation fails, please run the installer in debug mode and contact us at team@nextdns.io with the transcript of the installation:
 
 ```
 DEBUG=1 sh -c "$(curl -sL https://nextdns.io/install)"
 ```
 
-# Manual Install
+# Installing from AUR
 
-1. Install the binary
+1. (Optional step) Install yay AUR helper
 ```
+# Arch Linux
+git clone https://aur.archlinux.org/yay.git
+cd yay
+makepkg -si
+
+# Manjaro Linux
 sudo pacman -S yay
+
+2. Install the package from AUR
+```
 yay -S nextdns
 ```
-2. Configure it:
+
+3. Configure it:
 
 For a workstation:
 ```
