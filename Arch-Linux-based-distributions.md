@@ -28,6 +28,7 @@ makepkg -si
 
 # Manjaro Linux
 sudo pacman -S yay
+```
 
 2. Install the package from AUR
 ```
