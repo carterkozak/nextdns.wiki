@@ -12,6 +12,8 @@
 * [Raspbian](Debian-Based-Distribution)
 * [Arch Linux](Arch-Linux-based-distributions)
 * [Manjaro](Arch-Linux-based-distributions)
+* [OpenSUSE](Installer)
+* [Solus](Installer)
 * [FreeBSD](FreeBSD)
 * [NetBSD](Installer)
 * [OpenBSD](Installer)
