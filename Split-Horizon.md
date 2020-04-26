@@ -4,10 +4,8 @@ DNS53 or DoH servers themselves. Several servers can be specified for failover a
 several with different domain can be used; the first match wins.
 
 ```
-sudo nextdns install \
-    -setup-router \
-    -report-client-info \
-    -config abcdef \
+sudo nextdns config set \
     -forwarder mycompany.com=1.2.3.4,1.2.3.5 \
     -forwarder mycompany2.com=https://doh.mycompany.com/dns-query#1.2.3.4
+sudo nextdns restart
 ```
