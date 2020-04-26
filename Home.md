@@ -22,7 +22,7 @@ In case of installation issue, please search our [issue tracker](https://github.
 * Auto discovery and forwarding of LAN client's name and model.
 * Supports a vast number of platforms / OS / routers.
 * Can run on single host or at router level.
-* Local cache
+* [Local cache](Cache-Configuration)
 * Auto router setup (integrate with many different router firmware).
 * Serve from /etc/hosts.
 * Multi upstream healthcheck / fallback.
@@ -33,6 +33,7 @@ In case of installation issue, please search our [issue tracker](https://github.
 
 # Advanced Usages
 
+* [Cache Configuration](Cache-Configuration)
 * [Conditional configuration](Conditional-Configuration)
 * [Split Horizon](Split-Horizon)
 * [DNSMasq Integration](DNSMasq-Integration)
