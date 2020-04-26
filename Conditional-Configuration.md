@@ -12,12 +12,11 @@ If for instance, we want:
 The install command would be as follow:
 
 ```
-sudo nextdns install \
-    -setup-router \
-    -report-client-info \
+sudo nextdns config set \
     -config 10.0.4.0/24=12345 \
     -config 00:1c:42:2e:60:4a=67890 \
     -config abcdef
+sudo nextdns restart
 ```
 
 Note: the `-setup-router` will auto-detect the type of router and apply the
