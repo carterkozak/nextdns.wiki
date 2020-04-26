@@ -24,7 +24,7 @@ Please [see below](#supported-platforms) for more detailed instructions for your
 * Auto router setup (integrate with many different router firmware).
 * Serve from /etc/hosts.
 * Multi upstream healthcheck / fallback.
-* Conditional forwarder selection based on domain.
+* [Conditional forwarder](Split-Horizon) selection based on domain.
 * [Conditional NextDNS configuration ID](Conditional-Configuration) selection based on
   client subnet prefix or MAC address.
 * Auto detection of captive portals.
@@ -32,6 +32,8 @@ Please [see below](#supported-platforms) for more detailed instructions for your
 # Advanced Usages
 
 * [Conditional configuration](Conditional-Configuration)
+* [Split Horizon](Split-Horizon)
+* [DNSMasq Integration](DNSMasq-Integration)
 
 # Supported Platforms
 
