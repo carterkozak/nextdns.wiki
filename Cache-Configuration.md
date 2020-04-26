@@ -6,7 +6,7 @@ sudo nextdns config set -cache-size=10MB
 sudo nextdns restart
 ```
 
-The caching will obey individual records minimum TTL. Once the age of a record lived in the cache for more than its TTL, it becomes stale, and an upstream query is performed to refresh it. If for any reason, the upstream is not available, it will fallback on the stale record. This way, the adding some form of resiliency in addition to performance.
+The caching will obey individual records minimum TTL. Once the age of a record lived in the cache for more than its TTL, it becomes stale, and an upstream query is performed to refresh it. If for any reason, the upstream is not available, it will fallback on the stale record. This is adding some form of resiliency in addition to performance.
 
 There is a way to cap the maximum TTL allowed for a record in the cache. It will not rewrite the TTL of the record as seen by clients of the CLI, but will cap the maximum age an entry can live in the cache before being considered stale. You can use the `max-cache-age` for that.
 
