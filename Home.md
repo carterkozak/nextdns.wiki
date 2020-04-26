@@ -14,6 +14,8 @@ sh -c 'sh -c "$(curl -sL https://nextdns.io/install)"'
 
 Please [see below](#supported-platforms) for more detailed instructions for your platform.
 
+In case of installation issue, please search our [issue tracker](https://github.com/nextdns/nextdns/issues) for an existing solution, or please report your problem otherwise.
+
 # Features
 
 * Stub DNS53 to DoH proxy.
