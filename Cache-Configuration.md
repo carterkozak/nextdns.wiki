@@ -1,5 +1,4 @@
-NextDNS CLI can be used to cache DNS responses in memory. This is mostly useful for on-router installation with a reasonable amount of clients, or for UNIX clients installation lacking system level DNS caching. It is not recommended to enable caching on Windows or macOS, those OS have their own DNS caching.
-
+NextDNS CLI can be used to cache DNS responses in memory.
 To enable caching, set a value greater than zero for the `cache-size` parameter. A value `10MB` or less should be enough for most installations:
 
 ```
