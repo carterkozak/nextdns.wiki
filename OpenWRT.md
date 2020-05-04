@@ -4,8 +4,9 @@
 
 1. Enable SSH access to the router via the GUI in System -> Administration
 2. Connect to the router using SSH
-3. Execute: `sh -c "$(curl -sL https://nextdns.io/install)"`
-4. Follow the instructions
+3. Install curl: `opkg update && opkg install curl`
+4. Execute: `sh -c "$(curl -sL https://nextdns.io/install)"`
+5. Follow the instructions
 
 ## Upgrade
 
