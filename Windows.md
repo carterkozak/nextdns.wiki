@@ -1,11 +1,11 @@
-## Official App
+## Official (GUI) App
 
 1. Install our official app → https://nextdns.io/download/windows/stable.
 2. After installing, right-click on NextDNS icon in the Systray then open the Settings.
 3. Set your configuration ID as `Configuration ID`.
 3. Right-click on NextDNS icon in the Systray, then click on `Enable`.
 
-## Manual Install
+## Manual (CLI) Install
 
 1. Download the windows binary for the last revision
 2. Move it to a new directory `C:\\Program Files\NextDNS`
