@@ -9,4 +9,10 @@
 
 1. Download the windows binary for the last revision
 2. Move it to a new directory `C:\\Program Files\NextDNS`
-3. Execute: `C:\\Program Files\NextDNS\nextdns.exe install -config <your config_id> -report-client-info -auto-activate`
+3. As administrator, execute:
+```
+C:\\Program Files\NextDNS\nextdns.exe install ^
+  -config <your config_id> ^
+  -report-client-info ^
+  -auto-activate
+```
