@@ -8,6 +8,5 @@
 ## Manual Install
 
 1. Download the windows binary for the last revision
-2. Move it to a new director `C:\\Program Files\NextDNS`
+2. Move it to a new directory `C:\\Program Files\NextDNS`
 3. Execute: `C:\\Program Files\NextDNS\nextdns.exe install -config <config_id> -auto-activate`
-4. Set your Windows DNS to 127.0.0.1
