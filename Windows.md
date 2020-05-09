@@ -9,7 +9,8 @@
 
 1. Download the windows binary for the last revision
 2. Move it to a new directory `C:\\Program Files\NextDNS`
-3. As administrator, execute:
+3. Click on the Start menu, and type "cmd" and select "Run as administrator"
+3. Execute (replace `<your config_id>` by your configuration ID):
 ```
 C:\\Program Files\NextDNS\nextdns.exe install ^
   -config <your config_id> ^
