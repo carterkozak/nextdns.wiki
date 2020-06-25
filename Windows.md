@@ -17,4 +17,4 @@ C:\\Program Files\NextDNS\nextdns.exe install ^
   -report-client-info ^
   -auto-activate
 ```
-_Note: replace `<your config_id>` by your configuration ID_
+_Note: replace `<your config_id>` by your configuration ID without the < and >_
