@@ -16,6 +16,37 @@ Please [see below](#supported-platforms) for more detailed instructions for your
 
 In case of installation issue, please search our [issue tracker](https://github.com/nextdns/nextdns/issues) for an existing solution, or please report your problem otherwise.
 
+To upgrade or uninstall the NextDNS CLI, run the same install command again and select "Upgrade" or "Uninstall" from the menu.
+
+# Basic Usage
+
+Once installed, the `nextdns` command can be used to control the service. Here are the important commands to know:
+
+To start, stop, restart the daemon:
+```
+> nextdns start
+> nextdns stop
+> nextdns restart
+```
+
+_(do not use the `run` subcommand unless you know what you are doing)._
+
+To un/configure the local host to point to NextDNS CLI:
+```
+> nextdns activate
+> nextdns deactivate
+```
+
+To show daemon logs:
+```
+> nextdns log
+```
+
+For more commands:
+```
+> nextdns help
+```
+
 # Features
 
 * Stub DNS53 to DoH proxy.
