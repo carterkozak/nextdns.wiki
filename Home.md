@@ -94,7 +94,7 @@ For more commands:
 * [pfSense](Installer)
 * [Ubiquiti EdgeOS / USG](EdgeOS)
 * [VyOS](Installer)
-* [Synology DiskStation Manager DSM](Synology DSM)
+* [Synology DiskStation Manager DSM](Synology-DSM)
 * Synology Router Manager SRM ([WIP](https://github.com/nextdns/nextdns/issues/186))
 * [DD-WRT](DDWRT) (WIP)
 * Entware (WIP)
