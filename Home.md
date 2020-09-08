@@ -93,6 +93,7 @@ For more commands:
 * [AsusWRT-Merlin](AsusWRT-Merlin)
 * [pfSense](Installer)
 * [Ubiquiti EdgeOS / USG](EdgeOS)
+* [Ubiquiti UnifiOS / UDM](UnifiOS)
 * [VyOS](Installer)
 * [Synology DiskStation Manager DSM](Synology-DSM)
 * Synology Router Manager SRM ([WIP](https://github.com/nextdns/nextdns/issues/186))
