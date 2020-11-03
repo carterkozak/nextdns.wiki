@@ -4,7 +4,7 @@ Install instructions for Unifi Dream Machine (UDM) standard and pro routers.
 
 Enable SSH:
 
-* Go to your [unifi admin interface](https://setup.ui.com)
+* Go to your [unifi admin interface](https://setup.ui.com) (not the controller settings, but the Dream Machin settings) and select your device
 * Click on "Settings" at the bottom of the page
 * Go to the "Advanced" section on the left pan
 * Enable SSH
