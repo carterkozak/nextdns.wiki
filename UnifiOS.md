@@ -1,4 +1,4 @@
-Install instruction for Unifi Dream Machine (UDM) standard and pro routers.
+Install instructions for Unifi Dream Machine (UDM) standard and pro routers.
 
 # Install
 
@@ -17,6 +17,8 @@ Run the following command and follow the instructions:
 ```
 sh -c 'sh -c "$(curl -sL https://nextdns.io/install)"'
 ```
+
+*Note: Queries from the UDM itself won’t be routed to NextDNS nor encrypted due to current system limitation. All traffic from other devices on then network will.*
 
 # Upgrade
 
