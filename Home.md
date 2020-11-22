@@ -96,7 +96,7 @@ For more commands:
 * [Ubiquiti UnifiOS / UDM](UnifiOS)
 * [VyOS](Installer)
 * [Synology DiskStation Manager DSM](Synology-DSM)
-* Synology Router Manager SRM ([WIP](https://github.com/nextdns/nextdns/issues/186))
+* [Synology Router Manager SRM](Synology-SRM)
 * [DD-WRT](DDWRT) (WIP)
 * Entware (WIP)
 * OpnSense (soon)
