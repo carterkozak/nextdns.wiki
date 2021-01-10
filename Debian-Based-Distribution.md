@@ -2,8 +2,9 @@
 
 ## Install
 
-1. Run the following command: `sh -c "$(curl -sL https://nextdns.io/install)"`
-2. Follow the instructions.
+1. Make sure curl is installed by running `sudo apt-get install curl`
+2. Run the following command: `sh -c "$(curl -sL https://nextdns.io/install)"`
+3. Follow the instructions.
 
 ## Upgrade
 
