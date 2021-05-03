@@ -21,7 +21,7 @@ DEBUG=1 sh -c "$(curl -sL https://nextdns.io/install)"
 
 1. Install the binary
 ```
-sudo curl -s https://nextdns.io/yum.repo -o /etc/yum.repos.d/nextdns.repo
+sudo curl -Ls https://repo.nextdns.io/nextdns.repo -o /etc/yum.repos.d/nextdns.repo
 sudo yum install -y nextdns
 ```
 2. Configure it:
