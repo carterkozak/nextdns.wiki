@@ -22,8 +22,8 @@ DEBUG=1 sh -c "$(curl -sL https://nextdns.io/install)"
 
 1. Install the binary:
 ```
-wget -qO - https://nextdns.io/repo.gpg | sudo apt-key add -
-echo "deb https://nextdns.io/repo/deb stable main" | sudo tee /etc/apt/sources.list.d/nextdns.list
+sudo wget -qO /usr/share/keyrings/nextdns.gpg https://repo.nextdns.io/nextdns.gpg
+echo "deb [signed-by=/usr/share/keyrings/nextdns.gpg] https://repo.nextdns.io/deb stable main" | sudo tee /etc/apt/sources.list.d/nextdns.list
 sudo apt install apt-transport-https # only necessary on Debian
 sudo apt update
 sudo apt install nextdns
