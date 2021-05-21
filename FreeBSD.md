@@ -19,4 +19,27 @@ sh -c 'DEBUG=1 sh -c "$(curl -sL https://nextdns.io/install)"'
 
 # Manual Install
 
-Official port [coming soon](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=242752).
+1. Install from port:
+```
+cd /usr/ports/dns/nextdns
+make install
+```
+
+2. Configure NextDNS service
+
+#### Host mode:
+```
+nextdns install \
+  -config <your config id> \
+  -report-client-info \
+  -auto-activate
+```
+
+#### Router mode:
+```
+nextdns install \
+  -config <your config id> \
+  -report-client-info \
+  -setup-router
+```
+
