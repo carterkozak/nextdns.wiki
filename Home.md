@@ -18,6 +18,8 @@ In case of installation issue, please search our [issue tracker](https://github.
 
 To upgrade or uninstall the NextDNS CLI, run the same install command again and select "Upgrade" or "Uninstall" from the menu.
 
+Snapshot binaries can be downloaded [here](https://snapshot.nextdns.io/master/index.html).
+
 # Basic Usage
 
 Once installed, the `nextdns` command can be used to control the service. Here are the important commands to know:
