@@ -13,7 +13,7 @@
 9. Click OK
 10. Change the password
 
-To connect to SSH, use the admin username.
+To connect to SSH, use the root username with the admin password.
 
 ## Install NextDNS
 
